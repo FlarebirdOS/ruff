@@ -3,8 +3,8 @@ pkgname=(
     python-ruff
 )
 pkgbase=ruff
-pkgver=0.13.2
-pkgrel=1
+pkgver=0.14.1
+pkgrel=2
 pkgdesc="An extremely fast Python linter, written in Rust"
 arch=('x86_64')
 url="https://github.com/astral-sh/ruff"
@@ -20,7 +20,7 @@ makedepends=(
 )
 options=('!lto')
 source=(https://github.com/astral-sh/ruff/archive/${pkgver}/${pkgbase}-${pkgver}.tar.gz)
-sha256sums=(008287603094fd8ddb98bcc7dec91300a7067f1967d6e757758f3da0a83fbb5c)
+sha256sums=(cc633392bee7bb5676d4c6026f3850ca9f6105eb954fe005690e0fb495a17900)
 
 prepare() {
     cd ${pkgbase}-${pkgver}
